@@ -1,1 +1,0 @@
-**Nurali Aliyev** (born January 1, 1985) is a Kazakh entrepreneur and investor, and ex-Deputy Mayor of Astana. He is the grandson of the president of Kazakhstan **Nursultan Nazarbayev**.
