@@ -1,25 +1,7 @@
-Nurali Aliyev (born January 1, 1985) is a Kazakh entrepreneur and investor, and ex-Deputy Mayor of Astana. He is the grandson of the president of Kazakhstan
+Nurali Aliyev is a well-regarded figure in economics and finance, and is the ex-Deputy Mayor of Astana. He is the founder and shareholder of Capital Holding JSC which manages a diversified portfolio of 25 companies that span a number of different industries. 
 
-### **Biography**
+[Nurali Aliyev is](https://github.com/nuralialiyev/News/wiki/Nurali-Aliyev-is-financially-supporting-new-Kazakh-IT-companies) the founder and shareholder of Darmen Holding JSC, providing IT services to the corporate sector through its 12 subsidiary firms. The services range from the improvement of enterprise business processes, enterprise software solutions, enterprise cloud solutions, data centers, big data, software production, hardware production, hardware distribution, optic fibre construction and installation. 
 
-Born in Alma-Ata, he holds Executive Master of Business Administration from IMADEC University in Vienna, Austria.[1] Attended McCOMBS School of Business, University of Texas, USA (Marketing Strategy Course). Graduate of the Kazakh National Pedagogical University Abay of the Faculty of Economics. He studied at Pepperdine University (USA), International University (Austria).
+Nurali Aliyev is also a shareholder at Transtelecom JSC, one of the largest communications providers in Kazakhstan, specialising in the provision of a wide range of telecommunications services. 
 
-### **Business Interests**
-
-"CAPITAL HOLDING JSC" - Founder and shareholder
-
-Diversified Asset Holding Company, it owns 25 different companies, in different segments. Including mining exploration: gold, silver, zinc, commodity trading, telecom companies, production of beverages, commercial real-estate, hospitality, media.
-
-"KAZTECH HOLDING JSC"- Founder and shareholder
-
-Diversified Tech Holding - provides IT services to the corporate sector through its 12 subsidiary companies. Services include full corporate IT solutions, ranging from: improvement of enterprise business processes, enterprise software solutions, enterprise cloud solutions, data centers, big data, software production, hardware production, hardware distribution, optic fibre construction and installation.
-
-"TRANSTELECOM JSC"- Shareholder
-
-One of the largest communications providers in the Republic of Kazakhstan, specializes in the provision of a wide range of telecommunications services, as well as information and communication services.
-
-### **Appointment**
-
-In accordance with the decree of mayor of Astana on December 24, 2014, "On the distribution of responsibilities between the mayor of Astana city, his deputy and chief of staff," Deputy Mayor of Astana Nurali Aliyev is personally responsible for compliance with the adopted resolutions of city hall, decisions and orders of mayor of the laws of the Republic of Kazakhstan in communications, business, industry and agriculture, the implementation of the State program for accelerated industrial-innovative development of Kazakhstan for 2010-2014 (monitoring and control of the implementation of projects to ensure timely commissioning of facilities and the release of their design capacity, search and selection of projects for inclusion in the map of industrialization, the organization of the Regional Coordinating Council for accelerated industrial-innovative development of Astana)
-
-Source: https://en.wikipedia.org/wiki/Nurali_Aliyev
+Previously, Nurali Aliyev served as the Managing Director of the Development Bank of Kazakhstan, Chairman of the Board of Directors of Nurbank JSC, and President of the Sugar Center, JSC. Following his studies at Pepperdine University in California and at the International University in Austria, [Nurali Aliyev graduated](https://forbes.kz/process/urbanity/mission_complete) from the Abai Kazakh National University with a Bachelor of Economics and Finance. In 2006, Nurali attended the McCOMBS School of Business, University of Texas, and achieved an Executive Master of Business Administration from IMADEC University in Vienna, Austria.
